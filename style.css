@@ -1,0 +1,39 @@
+body {
+    font-family: Arial;
+    background: #f3f7fb;
+    padding: 20px;
+}
+
+.container {
+    max-width: 650px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ccc;
+}
+
+input, select, button {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: 1px solid #aaa;
+}
+
+button {
+    background: #007bff;
+    color: white;
+    cursor: pointer;
+}
+button:hover {
+    background: #0056b3;
+}
+
+.result {
+    background: #e8f4ff;
+    padding: 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 10px;
+}
